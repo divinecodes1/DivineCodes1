@@ -19,7 +19,7 @@ OUT = ROOT / "assets"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
 DWG = "PG-2026"
-REV = "G"
+REV = "H"
 SHEETS = 5
 
 THEMES = {
@@ -284,9 +284,10 @@ def datasheet(t, code, name, metric, mlabel, func, stack, live):
 
 # ------------------------------------------------------------------ sheet 04 revisions
 REVS = [
-    ("G", "SEP 2026 – NOW", "Working Student, Data & AI Architecture", "Infineon Technologies · Munich", "Excel → Medallion platform + enterprise RAG", True),
-    ("F", "MAR 2026 – NOW", "M.Eng. Automotive Software Engineering", "Deggendorf Institute of Technology", "Sem. 1 grade 1.6 · 2nd, SIXT Hackathon 2026", True),
-    ("E", "JUN 2024 – FEB 2026", "AI Software Engineer, Cloud Platform Engineering", "Motorola Solutions · Bengaluru", "MCP tools for 115 apps · 30% less debugging", False),
+    ("H", "SEP 2026 – NOW", "Working Student, Data & AI Architecture", "Infineon Technologies · Munich", "Excel → Medallion platform + enterprise RAG", True),
+    ("G", "MAR 2026 – NOW", "M.Eng. Automotive Software Engineering", "Deggendorf Institute of Technology", "Sem. 1 grade 1.6 · 2nd, SIXT Hackathon 2026", True),
+    ("F", "JUN 2024 – FEB 2026", "AI Software Engineer, Cloud Platform Engineering", "Motorola Solutions · Bengaluru", "MCP tools for 115 apps · 30% less debugging", False),
+    ("E", "AUG 2022 – JUN 2024", "AI/ML Core Member (part-time)", "Google Developer Student Clubs · DSC CHARUSAT", "ML sessions, mentoring · GCP workshops", False),
     ("D", "MAY 2022 – JUN 2024", "Software Engineer Intern, Cloud Platform & DevOps", "Motorola Solutions · Bengaluru", "2nd, Summer Innovation Hackathon 2023", False),
     ("C", "2021 – 2024", "B.Tech. Computer Engineering", "Charotar University of Science and Technology", "≈ 1.9 on the German scale", False),
     ("B", "AUG 2020 – JUN 2022", "Python Developer Intern", "Swabhav Techlabs · Remote", "Django · Flask · REST APIs · SQL", False),
