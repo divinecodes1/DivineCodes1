@@ -34,15 +34,14 @@ I make enterprise AI trustworthy by architecting the data underneath it: data pl
 
 | repo | what it does |
 |---|---|
-| [sixt-hackathon](https://github.com/divinecodes1/sixt-hackathon/tree/main/Project_3) | *Judge the Judge*, 2nd place at SIXT Hackathon 2026: policy-grounded LLM judge with claim-level checks |
+| [judge-the-judge](https://github.com/divinecodes1/judge-the-judge/tree/main/Project_3) | *Judge the Judge*, 2nd place at SIXT Hackathon 2026: policy-grounded LLM judge with claim-level checks |
 | [routeguard](https://github.com/divinecodes1/routeguard) | PiCar OS and RouteGuard: autonomous driving stack on a Raspberry Pi 5 with layered safety and an edge–cloud decision split |
-| [Transfer-and-Conversion-Intelligence-Platform](https://github.com/divinecodes1/Transfer-and-Conversion-Intelligence-Platform) | Runnable open-stack reporting platform with a six-layer architecture |
 | [ai-workflow-migration-kit](https://github.com/divinecodes1/ai-workflow-migration-kit) | Secure API and CLI for migrating AI workflows across platforms |
-| [Platform-Analytics-and-Automation](https://github.com/divinecodes1/Platform-Analytics-and-Automation) | GitLab resource analytics, CI/CD usage reporting and human-reviewed cleanup |
-| [Kubernetes-Production-Migration](https://github.com/divinecodes1/Kubernetes-Production-Migration) | Production-oriented AKS migration sample with Helm, monitoring and security |
-| [Infrastructure-Capacity-and-Performance-Reporting-Automation](https://github.com/divinecodes1/Infrastructure-Capacity-and-Performance-Reporting-Automation) | Capacity and performance reporting automation with Terraform, Ansible and Jenkins |
+| [gitlab-platform-analytics](https://github.com/divinecodes1/gitlab-platform-analytics) | GitLab resource analytics, CI/CD usage reporting and human-reviewed cleanup |
+| [aks-microservices-migration](https://github.com/divinecodes1/aks-microservices-migration) | Production-oriented AKS migration sample with Helm, monitoring and security |
+| [infra-capacity-reporting](https://github.com/divinecodes1/infra-capacity-reporting) | Capacity and performance reporting automation with Terraform, Ansible and Jenkins |
 
-**Planned:** [Robotics dataset quality pipeline](https://github.com/divinecodes1/Robotics-Dataset-Standardization-Quality-Pipeline) · [Dataiku projects](https://github.com/divinecodes1/dataiku)
+**Planned:** [Robotics dataset quality](https://github.com/divinecodes1/robotics-dataset-quality) · [Dataiku projects](https://github.com/divinecodes1/dataiku-projects)
 
 ---
 
