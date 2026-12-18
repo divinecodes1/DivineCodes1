@@ -84,7 +84,7 @@ CARDS = [
 
 
 def card(t: dict, name: str, tag: str, desc: str, stat: str, live: bool) -> str:
-    w, h = 580, 176
+    w, h = 580, 184
     b = [f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="{t["bg"]}" stroke="{t["line"]}"/>']
     tw = 14 + len(tag) * 7.6
     b.append(f'<rect x="28" y="26" width="{tw:.0f}" height="24" rx="12" fill="{t["acc2"]}"/>')
@@ -97,8 +97,8 @@ def card(t: dict, name: str, tag: str, desc: str, stat: str, live: bool) -> str:
         b.append(text(w - 28, 42, stat, size=12, fill=t["muted"], font=MONO, anchor="end"))
     b.append(text(28, 88, name, size=22, fill=t["ink"], weight=700, ls=-0.4))
     b.append(text(w - 28, 88, "↗", size=20, fill=t["acc"], anchor="end"))
-    for i, line in enumerate(textwrap.wrap(desc, 64)[:3]):
-        b.append(text(28, 118 + i * 22, line, size=14.5, fill=t["muted"]))
+    for i, line in enumerate(textwrap.wrap(desc, 56)[:3]):
+        b.append(text(28, 120 + i * 24, line, size=16.5, fill=t["muted"]))
     return svg(w, h, "".join(b), f"{name}: {desc}")
 
 
