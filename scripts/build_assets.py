@@ -329,10 +329,12 @@ def sheet_revisions(t):
 # ------------------------------------------------------------------ sheet 05 BOM
 BOM = [
     ("Agents & tools", "LangGraph, AI agents, MCP / FastMCP, REST API design"),
-    ("Retrieval", "RAG, BM25, BGE embeddings, reranking, PyTorch, LLM evaluation"),
+    ("Retrieval", "RAG, BM25, BGE embeddings, reranking, LLM evaluation"),
+    ("Machine learning", "PyTorch, data preprocessing, model experimentation, computer vision, YOLO"),
     ("Data platform", "Medallion Architecture, PostgreSQL, TimescaleDB, Elasticsearch, pgvector, Apache Spark, SQL"),
     ("Governance", "Guardrails, prompt-injection mitigation, structured outputs, human-in-the-loop, Langfuse, OpenTelemetry"),
-    ("Cloud platform", "Azure, Kubernetes (AKS / EKS / GKE), Docker, Linux, Azure DevOps, Jenkins, GitHub Actions, Prometheus, Grafana, ELK"),
+    ("Backend", "FastAPI, Django, Flask, REST APIs, server-side validation, testing"),
+    ("Cloud platform", "Azure, Google Cloud Platform, Kubernetes (AKS / EKS / GKE), Docker, Linux, Azure DevOps, Jenkins, GitHub Actions, Prometheus, Grafana, ELK"),
     ("Performance", "FrameView, PresentMon, frametime analysis, regression testing, anomaly detection"),
     ("Languages", "Python, TypeScript, Java, SQL, Bash"),
     ("Certifications", "Azure AZ-900, AZ-104, AZ-400 · Dataiku Core, Advanced, ML Practitioner · English C1"),
