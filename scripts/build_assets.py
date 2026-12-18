@@ -121,7 +121,7 @@ def sheet_title(t):
     b += [ln(x1, y - 8, x1, y + 8, t["acc"]), ln(x2, y - 8, x2, y + 8, t["acc"]), ln(x1, y, 214, y, t["acc"]),
           ln(346, y, x2, y, t["acc"]),
           f'<path d="M{x1} {y}l9 -4v8z M{x2} {y}l-9 -4v8z" fill="{t["acc"]}"/>',
-          tx(280, y + 4, "4+ YRS · AI & CLOUD", 11, t["acc"], 600, MONO, anchor="middle", ls=.8)]
+          tx(280, y + 4, "6+ YRS · SOFTWARE", 11, t["acc"], 600, MONO, anchor="middle", ls=.8)]
     b.append(tx(60, 226, "AI / Data Solutions Architect", 31, t["acc"], 650, ls=-.6))
     b.append(tx(60, 268, "I make enterprise AI trustworthy by architecting", 19, t["muted"]))
     b.append(tx(60, 294, "the data underneath it.", 19, t["muted"]))
