@@ -124,7 +124,7 @@ def button(t, label):
 
 
 # ------------------------------------------------------------------ stats
-STATS = [("115", "internal apps wired", "into AI via MCP"), ("30%", "less debugging time", "at Motorola Solutions"),
+STATS = [("115", "apps wired into AI", "via MCP · Motorola Solutions"), ("30%", "less debugging time", "at Motorola Solutions"),
          ("2 × 2nd", "hackathon places", "SIXT 2026 · Motorola 2023"), ("6+ yrs", "building software", "since 2020")]
 
 
