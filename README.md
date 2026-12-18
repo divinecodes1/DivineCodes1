@@ -28,7 +28,7 @@ I make enterprise AI trustworthy by architecting the data underneath it: data pl
 | [triage-agent](https://github.com/divinecodes1/triage-agent) | LangGraph root-cause agent; evidence-checked reports, human approval before any ticket |
 | [loglens-mcp](https://github.com/divinecodes1/loglens-mcp) | MCP server with six log-analysis tools: Drain3 clustering, deploy correlation, window diffs |
 | [framescope](https://github.com/divinecodes1/framescope) | Statistically gated frametime regression detection for PresentMon / FrameView captures |
-| [issue-memory](https://github.com/divinecodes1/issue-memory) | Known-issue RAG with hybrid retrieval, reranking and an evaluation harness |
+| [issue-memory](https://github.com/divinecodes1/issue-memory) | Known-issue RAG with hybrid retrieval, reranking and an evaluation harness · [**live demo**](https://issue-memory.onrender.com) |
 
 **More**
 
