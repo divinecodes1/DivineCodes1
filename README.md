@@ -1,30 +1,45 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/01-title-dark.svg"><img alt="Parth Goswami, AI / Data Solutions Architect in Munich. I make enterprise AI trustworthy by architecting the data underneath it." src="assets/01-title-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Parth Goswami, AI / Data Solutions Architect in Munich. I make enterprise AI trustworthy by architecting the data underneath it." src="assets/hero-light.svg" width="100%"></picture>
 
 <p align="center">
-<a href="https://divinecodes1.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/portfolio-dark.svg"><img alt="Portfolio: divinecodes1.github.io" src="assets/contact/portfolio-light.svg" width="32.5%"></picture></a>
-<a href="https://www.linkedin.com/in/divinecodes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/linkedin-dark.svg"><img alt="LinkedIn: in/divinecodes" src="assets/contact/linkedin-light.svg" width="32.5%"></picture></a>
-<a href="mailto:parth.goswami838@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.svg"><img alt="Email: parth.goswami838@gmail.com" src="assets/contact/email-light.svg" width="32.5%"></picture></a>
+<a href="https://divinecodes1.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img alt="Portfolio" src="assets/btn-portfolio-light.svg" width="32%"></picture></a>
+<a href="https://www.linkedin.com/in/divinecodes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" width="32%"></picture></a>
+<a href="mailto:parth.goswami838@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email: parth.goswami838@gmail.com" src="assets/btn-email-light.svg" width="32%"></picture></a>
 </p>
 
-<a href="https://github.com/divinecodes1/triage-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/02-system-dark.svg"><img alt="PerfLab system: captures, logs and known issues flow through framescope, loglens-mcp and issue-memory into triage-agent, then a human approval gate, then a ticket." src="assets/02-system-light.svg" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="115 internal apps wired into AI via MCP · 30% less debugging time at Motorola Solutions · 2nd place at SIXT Hackathon 2026 and Motorola Summer Innovation 2023 · 6+ years building software" src="assets/stats-light.svg" width="100%"></picture>
 
-<p>
-<a href="https://github.com/divinecodes1/triage-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/components/triage-agent-dark.svg"><img alt="C-01 triage-agent" src="assets/components/triage-agent-light.svg" width="49.5%"></picture></a>
-<a href="https://github.com/divinecodes1/loglens-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/components/loglens-mcp-dark.svg"><img alt="C-02 loglens-mcp" src="assets/components/loglens-mcp-light.svg" width="49.5%"></picture></a>
-<a href="https://github.com/divinecodes1/framescope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/components/framescope-dark.svg"><img alt="C-03 framescope" src="assets/components/framescope-light.svg" width="49.5%"></picture></a>
-<a href="https://issue-memory.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/components/issue-memory-dark.svg"><img alt="C-04 issue-memory, live" src="assets/components/issue-memory-light.svg" width="49.5%"></picture></a>
-<a href="https://divinecodes-judge-the-judge.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/components/judge-the-judge-dark.svg"><img alt="C-05 judge-the-judge, live" src="assets/components/judge-the-judge-light.svg" width="49.5%"></picture></a>
-<a href="https://github.com/divinecodes1/routeguard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/components/routeguard-dark.svg"><img alt="C-06 routeguard" src="assets/components/routeguard-light.svg" width="49.5%"></picture></a>
-</p>
+### `01` Featured work
 
-<sub>Sheet 03 · component datasheets. <b>LIVE</b> sheets open the running demo; source for those: <a href="https://github.com/divinecodes1/issue-memory">issue-memory</a> · <a href="https://github.com/divinecodes1/judge-the-judge">judge-the-judge</a>.</sub>
+<a href="https://github.com/divinecodes1/triage-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/triage-agent-dark.svg"><img alt="triage-agent" src="assets/cards/triage-agent-light.svg" width="49%"></picture></a>
+<a href="https://github.com/divinecodes1/loglens-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/loglens-mcp-dark.svg"><img alt="loglens-mcp" src="assets/cards/loglens-mcp-light.svg" width="49%"></picture></a>
+<a href="https://github.com/divinecodes1/framescope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/framescope-dark.svg"><img alt="framescope" src="assets/cards/framescope-light.svg" width="49%"></picture></a>
+<a href="https://issue-memory.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/issue-memory-dark.svg"><img alt="issue-memory (live demo)" src="assets/cards/issue-memory-light.svg" width="49%"></picture></a>
+<a href="https://divinecodes-judge-the-judge.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/judge-the-judge-dark.svg"><img alt="judge-the-judge (live demo)" src="assets/cards/judge-the-judge-light.svg" width="49%"></picture></a>
+<a href="https://github.com/divinecodes1/routeguard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/routeguard-dark.svg"><img alt="routeguard" src="assets/cards/routeguard-light.svg" width="49%"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/04-revisions-dark.svg"><img alt="Revision history: career and education, newest first." src="assets/04-revisions-light.svg" width="100%"></picture>
+<sub><b>LIVE</b> cards open the running demo · code: <a href="https://github.com/divinecodes1/issue-memory">issue-memory</a>, <a href="https://github.com/divinecodes1/judge-the-judge">judge-the-judge</a></sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/05-bom-dark.svg"><img alt="Bill of materials: toolkit grouped by subsystem." src="assets/05-bom-light.svg" width="100%"></picture>
+### `02` System
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg"><img alt="PerfLab: framescope, loglens-mcp and issue-memory feed triage-agent; a human approves before any ticket is filed." src="assets/system-light.svg" width="100%"></picture>
+
+### `03` Career
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg"><img alt="Career: Infineon (2026–), M.Eng. at Deggendorf (2026–), Motorola Solutions AI Software Engineer (2024–26), GDSC AI/ML Core Member (2022–24), Motorola intern (2022–24), B.Tech. CHARUSAT (2021–24), Swabhav Techlabs intern (2020–22), Diploma MSU Baroda (2018–21)" src="assets/career-light.svg" width="100%"></picture>
+
+### `04` Toolkit
+
+| | |
+|---|---|
+| **AI & agents** | LangGraph · MCP / FastMCP · RAG (BM25 + BGE, reranking) · LLM evaluation · PyTorch · computer vision |
+| **Data platform** | Medallion Architecture · PostgreSQL · TimescaleDB · Elasticsearch · pgvector · Apache Spark · SQL |
+| **Governance** | Guardrails · prompt-injection mitigation · human-in-the-loop · Langfuse · OpenTelemetry |
+| **Backend** | FastAPI · Django · Flask · REST APIs |
+| **Cloud & DevOps** | Azure · Google Cloud · Kubernetes · Docker · GitHub Actions · Jenkins · Prometheus · Grafana |
+| **Certified** | Azure AZ-900 · AZ-104 · AZ-400 · Dataiku Core, Advanced, ML Practitioner |
 
 <details>
-<summary><b>Appendix · more repositories</b></summary>
+<summary><b>More repositories</b></summary>
 <br>
 
 | | |
@@ -39,6 +54,4 @@
 
 </details>
 
-<a href="https://divinecodes1.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/06-approval-dark.svg"><img alt="Open to AI and data solutions architect roles in Germany." src="assets/06-approval-light.svg" width="100%"></picture></a>
-
-<p align="center"><sub>This profile is a drawing set generated by <a href="scripts/build_assets.py">scripts/build_assets.py</a>. Every sheet follows your light or dark theme.</sub></p>
+<a href="https://divinecodes1.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stamp-dark.svg"><img alt="Open to AI / Data Solutions Architect roles in Germany." src="assets/stamp-light.svg" width="100%"></picture></a>
