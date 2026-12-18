@@ -23,20 +23,17 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg"><img alt="PerfLab: framescope, loglens-mcp and issue-memory feed triage-agent; a human approves before any ticket is filed." src="assets/system-light.svg" width="100%"></picture>
 
-### `03` Career
+### `03` Experience
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg"><img alt="Career: Infineon (2026–), M.Eng. at Deggendorf (2026–), Motorola Solutions AI Software Engineer (2024–26), GDSC AI/ML Core Member (2022–24), Motorola intern (2022–24), B.Tech. CHARUSAT (2021–24), Swabhav Techlabs intern (2020–22), Diploma MSU Baroda (2018–21)" src="assets/career-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img alt="Experience: Infineon Technologies, Working Student Data & AI Architecture (Sep 2026 – now); Motorola Solutions, AI Software Engineer (Jun 2024 – Feb 2026); Google Developer Student Clubs CHARUSAT, AI/ML Core Member (Aug 2022 – Jun 2024); Motorola Solutions, Software Engineer Intern (May 2022 – Jun 2024); Swabhav Techlabs, Python Developer Intern (Aug 2020 – Jun 2022)" src="assets/experience-light.svg" width="100%"></picture>
 
-### `04` Toolkit
+### `04` Education
 
-| | |
-|---|---|
-| **AI & agents** | LangGraph · MCP / FastMCP · RAG (BM25 + BGE, reranking) · LLM evaluation · PyTorch · computer vision |
-| **Data platform** | Medallion Architecture · PostgreSQL · TimescaleDB · Elasticsearch · pgvector · Apache Spark · SQL |
-| **Governance** | Guardrails · prompt-injection mitigation · human-in-the-loop · Langfuse · OpenTelemetry |
-| **Backend** | FastAPI · Django · Flask · REST APIs |
-| **Cloud & DevOps** | Azure · Google Cloud · Kubernetes · Docker · GitHub Actions · Jenkins · Prometheus · Grafana |
-| **Certified** | Azure AZ-900 · AZ-104 · AZ-400 · Dataiku Core, Advanced, ML Practitioner |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img alt="Education: M.Eng. Automotive Software Engineering, Deggendorf Institute of Technology (2026 – now); B.Tech. Computer Engineering, CHARUSAT (2021 – 2024); Diploma in Computer Engineering, Maharaja Sayajirao University of Baroda (2018 – 2021)" src="assets/education-light.svg" width="100%"></picture>
+
+### `05` Toolkit
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img alt="Toolkit as a reference stack. Governance: guardrails, prompt-injection defense, human-in-the-loop, Langfuse, OpenTelemetry. Agents: LangGraph, MCP / FastMCP, AI agents, structured outputs. Retrieval and ML: RAG, BM25 + BGE, reranking, LLM evaluation, PyTorch, computer vision. Data platform: Medallion, PostgreSQL, TimescaleDB, Elasticsearch, pgvector, Spark, SQL. Backend: FastAPI, Django, Flask, REST APIs, Python, TypeScript, Java. Cloud and DevOps: Azure, Google Cloud, Kubernetes, Docker, GitHub Actions, Jenkins, Prometheus, Grafana. Certified: Azure AZ-900, AZ-104, AZ-400, Dataiku Core, Advanced, ML Practitioner." src="assets/toolkit-light.svg" width="100%"></picture>
 
 <details>
 <summary><b>More repositories</b></summary>

@@ -205,33 +205,133 @@ def card(t, name, metric, mlabel, desc, live):
     return svg(w, h, "".join(b), f"{name}: {desc} {metric} {mlabel}.")
 
 
-# ------------------------------------------------------------------ career
-CAREER = [
-    ("2026 –", "Working Student, Data & AI Architecture", "Infineon Technologies", True),
-    ("2026 –", "M.Eng. Automotive Software Engineering", "Deggendorf Inst. of Technology", True),
-    ("2024 – 26", "AI Software Engineer", "Motorola Solutions", False),
-    ("2022 – 24", "AI/ML Core Member (part-time)", "Google Developer Student Clubs", False),
-    ("2022 – 24", "Software Engineer Intern", "Motorola Solutions", False),
-    ("2021 – 24", "B.Tech. Computer Engineering", "CHARUSAT", False),
-    ("2020 – 22", "Python Developer Intern", "Swabhav Techlabs", False),
-    ("2018 – 21", "Diploma, Computer Engineering", "MSU Baroda", False),
+# ------------------------------------------------------------------ experience
+WORK = [
+    ("SEP 2026 – NOW", "Working Student, Data & AI Architecture", "Infineon Technologies · Munich",
+     "Excel extraction → Medallion platform + enterprise RAG", True),
+    ("JUN 2024 – FEB 2026", "AI Software Engineer", "Motorola Solutions · Bengaluru",
+     "MCP tools for 115 apps · 30% less debugging time", False),
+    ("AUG 2022 – JUN 2024", "AI/ML Core Member (part-time)", "Google Developer Student Clubs · CHARUSAT",
+     "ML sessions, mentoring and GCP workshops", False),
+    ("MAY 2022 – JUN 2024", "Software Engineer Intern", "Motorola Solutions · Bengaluru",
+     "2nd place, Summer Innovation Hackathon 2023", False),
+    ("AUG 2020 – JUN 2022", "Python Developer Intern", "Swabhav Techlabs · Remote",
+     "Django · Flask · REST APIs", False),
 ]
 
 
-def career(t):
-    rh, top = 36, 62
-    w, h = W, top + rh * len(CAREER) + 18
+def experience(t):
+    rh, top = 66, 64
+    w, h = W, top + rh * len(WORK) + 6
     b = frame(t, w, h)
-    b.append(tx(30, 42, "REVISION HISTORY · CAREER", 13, t["acc"], 700, MONO, ls=1.4))
-    x_line = 140
-    b.append(ln(x_line, top + 4, x_line, top + rh * len(CAREER) - 14, t["line"], 2))
-    for i, (d, role, org, cur) in enumerate(CAREER):
-        y = top + i * rh + 14
-        b.append(tx(30, y + 5, d, 13.5, t["muted"], 600, MONO))
-        b.append(f'<circle cx="{x_line}" cy="{y}" r="6" fill="{t["acc"] if cur else t["bg"]}" stroke="{t["acc"]}" stroke-width="2"/>')
-        b.append(tx(162, y + 5, role, 15.5, t["ink"], 650 if cur else 500))
-        b.append(tx(w - 30, y + 5, org, 14.5, t["acc"] if cur else t["muted"], 600 if cur else 400, anchor="end"))
-    return svg(w, h, "".join(b), "Career: " + "; ".join(f"{d} {r}, {o}" for d, r, o, _ in CAREER))
+    b.append(tx(30, 42, "EXPERIENCE", 13, t["acc"], 700, MONO, ls=1.6))
+    xl = 200
+    b.append(ln(xl, top + 10, xl, top + rh * (len(WORK) - 1) + 10, t["line"], 2))
+    for i, (d, role, org, note, cur) in enumerate(WORK):
+        y = top + i * rh + 10
+        b.append(tx(30, y + 5, d, 12.5, t["acc"] if cur else t["muted"], 700 if cur else 600, MONO))
+        if cur:
+            b.append(pulse(xl, y, 6, t["acc"]))
+        else:
+            b.append(f'<circle cx="{xl}" cy="{y}" r="6" fill="{t["bg"]}" stroke="{t["acc"]}" stroke-width="2"/>')
+        b.append(tx(222, y + 6, role, 16.5, t["ink"], 700 if cur else 600))
+        b.append(tx(222, y + 28, org, 14, t["acc"] if cur else t["muted"], 600 if cur else 400))
+        b.append(tx(w - 30, y + 28, note, 13.5, t["muted"], anchor="end"))
+    return svg(w, h, "".join(b), "Experience: " + "; ".join(f"{d} {r}, {o}: {n}" for d, r, o, n, _ in WORK))
+
+
+# ------------------------------------------------------------------ education
+EDU = [
+    ("M.Eng.", "Automotive Software Engineering", "Deggendorf Institute of Technology", "MAR 2026 – NOW", "1.6", "semester 1", True),
+    ("B.Tech.", "Computer Engineering", "Charotar University (CHARUSAT)", "2021 – 2024", "≈ 1.9", "German scale", False),
+    ("Diploma", "Computer Engineering", "Maharaja Sayajirao University", "2018 – 2021", "≈ 1.6", "German scale", False),
+]
+
+
+def education(t):
+    w, h = W, 256
+    b = frame(t, w, h)
+    b.append(tx(30, 42, "EDUCATION", 13, t["acc"], 700, MONO, ls=1.6))
+    cw, gap, x0 = 252, 12, 30
+    for i, (deg, field, school, when, grade, gnote, cur) in enumerate(EDU):
+        x = x0 + i * (cw + gap)
+        y = 62
+        b.append(f'<rect x="{x}" y="{y}" width="{cw}" height="170" rx="10" fill="{t["acc2"] if cur else t["panel"]}" '
+                 f'stroke="{t["acc"] if cur else t["line"]}" stroke-width="{1.6 if cur else 1}"/>')
+        b.append(tx(x + 18, y + 34, deg, 22, t["acc"], 750, ls=-.4))
+        if cur:
+            b.append(f'<rect x="{x+cw-86}" y="{y+16}" width="70" height="22" rx="11" fill="{t["acc"]}"/>')
+            b.append(tx(x + cw - 51, y + 31.5, "CURRENT", 10.5, t["on"], 800, MONO, anchor="middle", ls=.8))
+        fl = textwrap.wrap(field, 24)
+        for k, s_ in enumerate(fl):
+            b.append(tx(x + 18, y + 60 + k * 19, s_, 15, t["ink"], 650))
+        b.append(tx(x + 18, y + 60 + len(fl) * 19 + 2, school, 13, t["muted"]))
+        b.append(ln(x + 18, y + 118, x + cw - 18, y + 118, t["line"]))
+        b.append(tx(x + 18, y + 148, when, 12.5, t["muted"], 600, MONO))
+        b.append(tx(x + cw - 18, y + 148, grade, 24, t["ink"], 750, anchor="end"))
+        b.append(tx(x + cw - 18, y + 163, gnote, 11, t["muted"], anchor="end"))
+    return svg(w, h, "".join(b), "Education: " + "; ".join(f"{d} {f}, {s}, {wn}, grade {g} ({n})" for d, f, s, wn, g, n, _ in EDU))
+
+
+# ------------------------------------------------------------------ toolkit: reference architecture stack
+STACK = [  # top of the stack first
+    ("L6", "Governance", ["Guardrails", "Prompt-injection defense", "Human-in-the-loop", "Langfuse", "OpenTelemetry"]),
+    ("L5", "Agents", ["LangGraph", "MCP / FastMCP", "AI agents", "Structured outputs"]),
+    ("L4", "Retrieval & ML", ["RAG", "BM25 + BGE", "Reranking", "LLM evaluation", "PyTorch", "Computer vision"]),
+    ("L3", "Data platform", ["Medallion", "PostgreSQL", "TimescaleDB", "Elasticsearch", "pgvector", "Spark", "SQL"]),
+    ("L2", "Backend", ["FastAPI", "Django", "Flask", "REST APIs", "Python", "TypeScript", "Java"]),
+    ("L1", "Cloud & DevOps", ["Azure", "Google Cloud", "Kubernetes", "Docker", "GitHub Actions", "Jenkins", "Prometheus", "Grafana"]),
+]
+CERTS = ["AZ-900", "AZ-104", "AZ-400", "Dataiku Core", "Dataiku Advanced", "Dataiku ML"]
+
+
+def _chip_w(s, size=13.5):
+    return 20 + len(s) * size * 0.55
+
+
+def toolkit(t):
+    w = W
+    x0, xc, xr = 30, 190, w - 30
+    rows, y = [], 64
+    for code, name, chips in STACK:  # lay out chips, wrapping inside the band
+        lines, cur, cx = [], [], xc
+        for c in chips:
+            cw = _chip_w(c)
+            if cur and cx + cw > xr - 10:
+                lines.append(cur); cur, cx = [], xc
+            cur.append((c, cx, cw)); cx += cw + 8
+        lines.append(cur)
+        bh = 20 + len(lines) * 28 + (len(lines) - 1) * 6
+        rows.append((code, name, lines, y, bh))
+        y += bh + 8
+    cert_y = y + 14
+    h = cert_y + 76
+    b = frame(t, w, h)
+    b.append(tx(30, 42, "TOOLKIT · REFERENCE STACK", 13, t["acc"], 700, MONO, ls=1.6))
+    n = len(rows)
+    for k, (code, name, lines, by, bh) in enumerate(rows):
+        op = 0.35 + 0.65 * (n - 1 - k) / (n - 1)  # bars get stronger towards the top layer
+        b.append(f'<rect x="{x0}" y="{by}" width="{xr-x0}" height="{bh}" rx="8" fill="{t["panel"]}" stroke="{t["line"]}"/>')
+        b.append(f'<rect x="{x0}" y="{by}" width="6" height="{bh}" rx="3" fill="{t["acc"]}" fill-opacity="{op:.2f}"/>')
+        b.append(tx(x0 + 22, by + bh / 2 - 3, code, 11, t["acc"], 800, MONO, ls=1))
+        b.append(tx(x0 + 22, by + bh / 2 + 15, name, 15, t["ink"], 700))
+        for li, line in enumerate(lines):
+            cy = by + 10 + li * 34
+            for c, cx, cw in line:
+                b.append(f'<rect x="{cx:.1f}" y="{cy}" width="{cw:.1f}" height="28" rx="14" fill="{t["bg"]}" stroke="{t["acc"]}" stroke-opacity=".55"/>')
+                b.append(tx(cx + cw / 2, cy + 18.5, c, 13.5, t["ink"], 500, anchor="middle"))
+    # certifications as seals
+    b.append(tx(x0, cert_y + 6, "CERTIFIED", 11, t["acc"], 800, MONO, ls=1.6))
+    cx = x0
+    for c in CERTS:
+        cw = _chip_w(c, 13) + 18
+        b.append(f'<rect x="{cx:.1f}" y="{cert_y+16}" width="{cw:.1f}" height="32" rx="16" fill="{t["acc"]}"/>')
+        b.append(f'<circle cx="{cx+17:.1f}" cy="{cert_y+32}" r="7" fill="none" stroke="{t["on"]}" stroke-width="1.6"/>')
+        b.append(f'<path d="M{cx+13.5:.1f} {cert_y+32}l2.5 2.5l4.5-5" fill="none" stroke="{t["on"]}" stroke-width="1.6"/>')
+        b.append(tx(cx + 30, cert_y + 36.5, c, 13, t["on"], 700))
+        cx += cw + 8
+    label = "Toolkit. " + " ".join(f"{name}: {', '.join(ch)}." for _, name, ch in STACK) + " Certified: " + ", ".join(CERTS) + "."
+    return svg(w, h, "".join(b), label)
 
 
 # ------------------------------------------------------------------ closing stamp
@@ -251,7 +351,8 @@ def main():
         shutil.rmtree(OUT)
     (OUT / "cards").mkdir(parents=True)
     for mode, t in THEMES.items():
-        for name, fn in (("hero", hero), ("stats", stats), ("system", system), ("career", career), ("stamp", stamp)):
+        for name, fn in (("hero", hero), ("stats", stats), ("system", system), ("experience", experience),
+                         ("education", education), ("toolkit", toolkit), ("stamp", stamp)):
             (OUT / f"{name}-{mode}.svg").write_text(fn(t), encoding="utf-8")
         for slug, label in BUTTONS:
             (OUT / f"btn-{slug}-{mode}.svg").write_text(button(t, label), encoding="utf-8")
